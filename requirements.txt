@@ -1,0 +1,9 @@
+scgpt
+scanpy
+anndata
+scikit-learn
+numpy
+scipy
+pandas
+torch
+h5py

@@ -1,0 +1,4 @@
+metric,alphabetical_window,hvg_window,note
+macro_f1_lr_probe,0.178,0.513,"12k NK atlas, patient-level split, LR probe, balanced class weights"
+bug_reproduction_control,0.186,,alphabetical window recomputed under the fixed protocol
+frozen7_lr_probe,0.18,0.48,"frozen 7-class metric, fixed pipeline (0.48-0.51 depending on probe details)"
